@@ -1,0 +1,21 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="48" viewBox="0 0 220 48">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <style>
+      .word{font-family: 'Segoe UI', Tahoma, sans-serif; font-weight: 700; font-size: 30px;}
+    </style>
+  </defs>
+  <!-- House icon -->
+  <g transform="translate(8,6)">
+    <polygon points="20,0 40,16 40,40 0,40 0,16" fill="url(#g)"/>
+    <rect x="8" y="22" width="12" height="14" rx="2" fill="#ffffff" opacity="0.9"/>
+  </g>
+  <!-- Text -->
+  <text x="62" y="22" class="word" fill="#111827">HomeHub</text>
+ 
+  <text x="62" y="50" class="word" fill="#0ea5e9" style="font-weight:600; font-size:28px">Services</text>
+</svg>
